@@ -1,0 +1,14 @@
+/target/
+/bindings/
+Cargo.lock
+
+# Local reverse-engineering artifacts are not part of the distributable
+# library. APKs, decompiler output, and instrumentation tools may include
+# proprietary code or account/session data.
+/research/
+/frida-server
+/sniff*.js
+
+# Dynamic-capture logs can contain account identifiers, session metadata,
+# URLs, and other sensitive runtime data. Keep them out of commits.
+/povo-*.log
